@@ -76,3 +76,34 @@ The processor uses an 8-bit instruction format:
 │           └── register_file_tb.v
 │
 └── 8bit risc processor.xpr
+## 🧪 Verification
+
+The processor was tested using Verilog testbenches in **AMD Xilinx Vivado Simulator**.
+
+The testbenches verify:
+
+- ALU operations
+- Register file read/write operations
+- Program counter operation
+- Instruction memory
+- Control unit
+- Complete CPU datapath
+
+## 🚀 Future Improvements
+
+- Add load/store instructions
+- Add branch and jump instructions
+- Expand the register file
+- Add data memory
+- Implement a larger instruction set
+- Implement the processor on an FPGA board
+
+## 👨‍💻 Author
+
+**Praneeth N**
+
+Electronics and Communication Engineering
+
+---
+
+⭐ This project demonstrates the design and simulation of a basic 8-bit RISC processor using Verilog HDL and AMD Xilinx Vivado.
